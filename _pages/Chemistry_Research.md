@@ -21,6 +21,7 @@ When thinking about greenhouse gas emissions from chemical reactions, the mind c
   **Figure 1.** Diagram depicting a typical malonic acid decarboxylation reaction. On the products side we see CO2, as these reactions produce one equivalent of CO2 per reaction. The triangle over the reaction arrow denotes the fact that there must be an input of energy (heat) for this reaciton to proceed. 
 </p>
 
+One chemical humans can not get enough of, literally, is ammonia, used mainly in producing fertilizers. Globally, roughly 80% of the ammonia that is made goes to the fertilizer industry.[11] In 2020, it is estimated that between 400 Mt to 450 Mt of CO2 were produced by from the synthesis of ammonia, representing roughly 35% of emissions from the chemical industry. One reason for the large emissions from the Haber-Bosch process is the requirement of hydrogen as a reagent, which is mainly sourced from combusting fossil fuels. Further, the reaction conditions require high heats and pressures, which require input of a lot of energy. To address this, research has targeted finding milder coniditions for the reaction. This includes using electrochemistry to catalyse the formation of ammonia.[12]
 
 
 **Production of Consumables**
