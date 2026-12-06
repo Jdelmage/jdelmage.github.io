@@ -5,25 +5,26 @@ permalink: /chemistryresearch/
 author_profile: true
 ---
 
-**Impact of Chemistry Research on the Earths Climate**
+**Impact of Chemistry on the Earths Climate**
 
-Before attempting to understand the climate impact of chemistry research in an academic setting,
-it is important to contextualize this work. In the grand scheme of greenhouse gas emissions from 
-the chemistry sector, academic research labs do not generate nearly as much emissions as 
-industrial scale chemistry[2]. Data from 2016 estimates that the chemical industry was responsible for 
-6% of global emissions, making it an important sector to address as governments aim for net zero[3].
-However, for industry to transition to greener, more sustainable, chemistries, the reactions and 
-precident needs to exist. Therefore, one of the roles that chemical research can play is in the design 
-of chemistry that demands less resources and produces less emissions. 
+Before attempting to understand the climate impact of chemistry research in an academic setting, it is important to contextualize this work. In the grand scheme of greenhouse gas emissions from the chemistry sector, academic research labs do not generate nearly as much emissions as industrial scale chemistry[2]. Data from 2016 estimates that the chemical industry was responsible for 6% of global emissions, making it an important sector to address as governments aim for net zero[3]. However, for industry to transition to greener, more sustainable, chemistries, the reactions and precident needs to exist. Therefore, one of the roles that chemical research can play is in the design of chemistry that demands less resources and produces less emissions. 
 
 However, this is not to say that academic researchers in chemistry are blameless, and should not be concerned with the greenhouse gas emissions of their work. A 2024 study, which attempted to measure the emissions of graduate students from three labs, found that the per capita emissions were 5.6teq of CO<sub>2</sub>. These values ranged widely, dependent on the field of chemistry, but certain factors remained constant. For example, across the three labs, purchases (consumables, chemicals, solvents, gasses and misc) drove emissions, led by chemicals[8]. This will be discussed further, but it is clear that their is potential for emission reductions in academic chemistry research labs.  
 
 
 **Greenhouse Gas Emissions from Chemical Reactions**
 
+When thinking about greenhouse gas emissions from chemical reactions, the mind could travel in several derections. The first could be organic reactions, such as the decarboxylation of malonic esters[10], which directly produce CO2 as a proudct, such as the scheme shown in Figure 1.. However, it is likely that the CO2-eq produced by this type of chemical reaction are small enough to be considered insignificant. Two reactions that are very commonly done on industrial scales, the Haber-Bosch process and the reactions that govern the production of cement, on the other hand, produce a large amount of CO2. We will explore both of these reactions, discuss their respective carbon footprint, and recognize their potential for being replaced with more sustainable chemistries. 
+
+
+
 
 **Production of Consumables**
 
+If one is concerned solely with the carbon footprint coming out of research labs, such as the work I will do as a PhD student, one of the largest slices of the carbon footprint pie is the production of consumables. Consumables 
+
 
 **Energy Demand of Chemistry Labs**
+
+In chemistry labs, we rely on several technologies that often have large demands in terms of energy requirements. Examples of this include instruments, used for analysis, fume hoods which are used to keep us safe, and hot plates that are used to add heat to chemical reactions. 
 
