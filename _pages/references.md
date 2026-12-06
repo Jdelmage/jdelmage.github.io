@@ -28,6 +28,8 @@ related global greenhouse gas emission pathways, in the context of strengthening
 sustainable development, and efforts to eradicate poverty [Masson-Delmotte, V., P. Zhai, H.-O. Pörtner, D. Roberts, J. Skea, P.R. Shukla,
 A. Pirani, W. Moufouma-Okia, C. Péan, R. Pidcock, S. Connors, J.B.R. Matthews, Y. Chen, X. Zhou, M.I. Gomis, E. Lonnoy, T. Maycock, M. Tignor, and T. Waterfield (eds.)]. Cambridge University Press, Cambridge, UK and New York, NY, USA, 616 pp., doi:10.1017/9781009157940.
 
+[10]Manion, J. A., McMillen, D. F., & Malhotra, R. (1996). Decarboxylation and Coupling Reactions of Aromatic Acids under Coal-Liquefaction Conditions. Energy & Fuels, 10(3), 776–788. https://doi.org/10.1021/ef950219c
+
 
 
 <!-- {% include base_path %} -->
