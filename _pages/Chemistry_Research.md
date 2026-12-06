@@ -16,6 +16,10 @@ However, this is not to say that academic researchers in chemistry are blameless
 
 When thinking about greenhouse gas emissions from chemical reactions, the mind could travel in several derections. The first could be organic reactions, such as the decarboxylation of malonic esters[10], which directly produce CO2 as a proudct, such as the scheme shown in Figure 1.. However, it is likely that the CO2-eq produced by this type of chemical reaction are small enough to be considered insignificant. Two reactions that are very commonly done on industrial scales, the Haber-Bosch process and the reactions that govern the production of cement, on the other hand, produce a large amount of CO2. We will explore both of these reactions, discuss their respective carbon footprint, and recognize their potential for being replaced with more sustainable chemistries. 
 
+<p align="center">
+  <img src="/images/decarboxylation.png" />
+  **Figure 1.** Diagram depicting a typical malonic acid decarboxylation reaction. On the products side we see CO2, as these reactions produce one equivalent of CO2 per reaction. The triangle over the reaction arrow denotes the fact that there must be an input of energy (heat) for this reaciton to proceed. 
+</p>
 
 
 
