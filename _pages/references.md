@@ -30,6 +30,11 @@ A. Pirani, W. Moufouma-Okia, C. Péan, R. Pidcock, S. Connors, J.B.R. Matthews, 
 
 [10]Manion, J. A., McMillen, D. F., & Malhotra, R. (1996). Decarboxylation and Coupling Reactions of Aromatic Acids under Coal-Liquefaction Conditions. Energy & Fuels, 10(3), 776–788. https://doi.org/10.1021/ef950219c
 
+[11]Watanabe, Y., Aoki, W., & Ueda, M. (2023). Ammonia Production Using Bacteria and Yeast toward a Sustainable Society. Bioengineering, 10(1), 82. https://doi.org/10.3390/bioengineering10010082
+
+
+[12]Capdevila-Cortada, M. (2019). Electrifying the Haber–Bosch. Nature Catalysis, 2(12), 1055–1055. https://doi.org/10.1038/s41929-019-0414-4
+
 
 
 <!-- {% include base_path %} -->
