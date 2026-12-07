@@ -25,7 +25,7 @@ One might notice that none of the twelve principles of green chemistry inherentl
 **Ball Milling for Solventless Chemistry**
 <p align="center">
   
-<video src="/images/1000007547.mp4" width="320" height="240" controls></video>
+<img src="/images/ball_mill.gif" width="320" height="240" controls>
 
   **Figure 2.** A video dsiplaying a ball mill in action for chemical synthesis. Usage of a ball mill can remove the requirement for solvent and energy intensive refluxes. 
   
