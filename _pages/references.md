@@ -35,6 +35,13 @@ A. Pirani, W. Moufouma-Okia, C. Péan, R. Pidcock, S. Connors, J.B.R. Matthews, 
 
 [12]Capdevila-Cortada, M. (2019). Electrifying the Haber–Bosch. Nature Catalysis, 2(12), 1055–1055. https://doi.org/10.1038/s41929-019-0414-4
 
+[13]Dinneen, J. (2026). COP31 kicks off as planet faces imminent overshoot of 1.5 °C climate target. Nature. https://doi.org/10.1038/d41586-026-03631-w
+
+[14]M. Pathak, R. Slade, P.R. Shukla, J. Skea, R. Pichs-Madruga, D. Ürge-Vorsatz,2022: Technical Summary. In: Climate
+Change 2022: Mitigation of Climate Change. Contribution of Working Group III to the Sixth Assessment Report of the
+Intergovernmental Panel on Climate Change [P.R. Shukla, J. Skea, R. Slade, A. Al Khourdajie, R. van Diemen, D. McCollum,
+M. Pathak, S. Some, P. Vyas, R. Fradera, M. Belkacemi, A. Hasija, G. Lisboa, S. Luz, J. Malley, (eds.)]. Cambridge University
+Press, Cambridge, UK and New York, NY, USA. doi: 10.1017/9781009157926.002.
 
 
 <!-- {% include base_path %} -->
