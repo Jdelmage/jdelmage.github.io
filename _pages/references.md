@@ -45,6 +45,11 @@ Press, Cambridge, UK and New York, NY, USA. doi: 10.1017/9781009157926.002.
 
 [15]Machado, T. F., Serra, M. E. S., Murtinho, D., Valente, A. J. M., & Naushad, Mu. (2021). Covalent Organic Frameworks: Synthesis, Properties and Applications—An Overview. Polymers, 13(6), 970. https://doi.org/10.3390/polym13060970
 
+[16] Aasen, K., & Buckley, H. L. (2026). Mechanochemical crystallization of covalent organic frameworks: From the linkage up. Chemical Society Reviews, 55(22), 11796–11854. https://doi.org/10.1039/d6cs01069e
+
+[17]Do, J.-L., & Friščić, T. (2017). Mechanochemistry: A Force of Synthesis. ACS Central Science, 3(1), 13–19. https://doi.org/10.1021/acscentsci.6b00277
+
+
 
 
 <!-- {% include base_path %} -->
