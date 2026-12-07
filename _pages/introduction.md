@@ -24,10 +24,9 @@ is causing irreversible changes to the planet. Amongst these changes are hotter 
 
 <p align="center">
   <img src="/images/paris_agreement_1point5degrees.png" />
-  
-  **Figure 3.** Plot illustrating the modelled pathways and emissions outcomes of different policy pathways. The red pathway represents were we were with respect to policy at the release of AR6 in 2021, while the blue curve represents where we would need to be to limit warming to 1.5 degrees celcius. 
-
 </p>
+
+  **Figure 3.** Plot illustrating the modelled pathways and emissions outcomes of different policy pathways. The red pathway represents were we were with respect to policy at the release of AR6 in 2021, while the blue curve represents where we would need to be to limit warming to 1.5 degrees celcius. 
 
 In the 2018 IPCC special report, they thoroughly disseminate the reality of what 1.5 degrees of warming and beyond would mean for the earth and humans. This is beyond the scope of this project, but the key point to take away is that remianing below the 1.5 degrees mark will require efforts from all sectors, requiring all hands on deck. An important part of this is addressing academic research and the carbon footprint that our work can carry. Since I am a chemist by trade, and am doing research at the interfce of materials chemistry and analytical chemsitry, I will address what it would mean for chemists to align their work with a paridigm that mitigates our carbon footprint. 
 
