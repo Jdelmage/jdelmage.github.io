@@ -28,6 +28,11 @@ is causing irreversible changes to the planet. Amongst these changes are hotter 
 
   **Figure 3.** Plot illustrating the modelled pathways and emissions outcomes of different policy pathways. The red pathway represents were we were with respect to policy at the release of AR6 in 2021, while the blue curve represents where we would need to be to limit warming to 1.5 degrees celcius. 
 
-In the 2018 IPCC special report, they thoroughly disseminate the reality of what 1.5 degrees of warming and beyond would mean for the earth and humans. This is beyond the scope of this project, but the key point to take away is that remianing below the 1.5 degrees mark will require efforts from all sectors, requiring all hands on deck. An important part of this is addressing academic research and the carbon footprint that our work can carry. Since I am a chemist by trade, and am doing research at the interfce of materials chemistry and analytical chemsitry, I will address what it would mean for chemists to align their work with a paridigm that mitigates our carbon footprint. 
+In the 2018 IPCC special report, they thoroughly disseminate the reality of what 1.5 degrees of warming and beyond would mean for the earth and humans. This is beyond the scope of this project, but the key point to take away is that remianing below the 1.5 degrees mark will require efforts from all sectors, requiring all hands on deck. However, recently, in 2026, it was announced that current research suggests the planet will overshoot the 1.5 degrees celcius goal set out in the Paris Agreement in 2015.[13] Despite this, governments, climate related institutions, and individuals should still take all effort to mitigate the impacts of climate change.
+
+Quoting directly from the IPCC, "_Climate change mitigation refers to actions or activities that limit emissions of greenhouse gases (GHGs) from entering the atmosphere and/or reduce their levels in the atmosphere_."
+
+
+An important part of this is addressing academic research and the carbon footprint that our work can carry. Since I am a chemist by trade, and am doing research at the interfce of materials chemistry and analytical chemsitry, I will address what it would mean for chemists to align their work with a paridigm that mitigates our carbon footprint. 
 
 
