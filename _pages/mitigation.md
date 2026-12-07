@@ -23,6 +23,8 @@ One might notice that none of the twelve principles of green chemistry inherentl
 
 
 **Ball Milling for Solventless Chemistry**
+
+Kirsten Aasen, a PhD candidate in the Buckley group, has been exploring the usage on mechanochemistry in the synthesis of covalent organic frameworks (COFs). COFs are an emerging material in chemistry with applications in fields ranging from gas storage, to water filtration, and even drug release.[15] However, traditionally they are costly to synthesize, requiring the use of lots of solvents - often highly toxic solvetns - and high reaction temperatures. These conditions lead to a chemical reaction with a high embodied carbon and energy cost, and don't align well with sustainable chemistry. To address this shortcomings of COFs, Kirsten has explored mechanochemical synthesis of COFs, requiring very little solvent and no heating.[16]
 <p align="center">
   
 <img src="/images/ball_mill.gif" width="320" height="240" controls>
