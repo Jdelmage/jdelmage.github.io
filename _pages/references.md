@@ -43,6 +43,9 @@ Intergovernmental Panel on Climate Change [P.R. Shukla, J. Skea, R. Slade, A. Al
 M. Pathak, S. Some, P. Vyas, R. Fradera, M. Belkacemi, A. Hasija, G. Lisboa, S. Luz, J. Malley, (eds.)]. Cambridge University
 Press, Cambridge, UK and New York, NY, USA. doi: 10.1017/9781009157926.002.
 
+[15]Machado, T. F., Serra, M. E. S., Murtinho, D., Valente, A. J. M., & Naushad, Mu. (2021). Covalent Organic Frameworks: Synthesis, Properties and Applications—An Overview. Polymers, 13(6), 970. https://doi.org/10.3390/polym13060970
+
+
 
 <!-- {% include base_path %} -->
 
