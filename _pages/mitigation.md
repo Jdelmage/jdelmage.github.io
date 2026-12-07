@@ -7,11 +7,11 @@ author_profile: true
 
 **A Story of Green Chemistry**
 
+Some would argue that the first time that the environmental impacts of chemistry first took the main stage was the period following the publication of Rachel Carson's "_Silent Spring_". This book, which was centered on the usage of dichlorodiphenyltrichloroethane (DDT) in North America and the apocalyptic fallout on the environment.[18] This book was largely responsible for the passing of the National Environmental Responsibility Act, whose goal was to recognize that it is important to ensure scientists maintain conditions whereby man and the environment can healthily co-exist. However, it wasn't until three decades later, in 1997, that the green chemistry institute, and the first PhD program specializing in green chemistry, were founded. In the thirty years since, green chemistry has continued to grow and green chemists have begun to connect the dots between climate change and the chemical industry. 
 
-
-Green chemistry refers to a field of chemistry that aims to minimize use of harmful chemicals, while promoting more sustainable 
+To clarify, green chemistry refers to a field of chemistry that aims to minimize use of harmful chemicals, while promoting more sustainable 
 chemical practices. Made up of twelve core principles, shown in Figure 1., green chemistry serves as a good lens through which 
-to understand the mitigation potential of chemistry. To take this a step further, we will analyze the mitigation potential of green chemistry through the lens of Kirsten Aasen, a PhD candidate in the Buckley group. 
+to understand the mitigation potential of chemistry. For example, principle 6, design for energy efficiency, lowers the energy imputs into a chemical reaction, limiting the carbon footprint. Another example is principle 2, atom economy, which aims to minimize the inputs used in a chemical reaction. As we have established, consumables have one of the largest carbon footprints in chemistry, so limiting them inherently limits the climate impact of a given body of work. To take these ideas a step further, I will analyze the mitigation potential of green chemistry through the lens of Kirsten Aasen, a PhD candidate in the Buckley group. 
 
 <p align="center">
   <img src="/images/chemacs.jpg" />
