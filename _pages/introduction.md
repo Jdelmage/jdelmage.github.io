@@ -38,6 +38,6 @@ Quoting directly from the IPCC, "_Climate change mitigation refers to actions or
 
 **Figure 4.** Examples of climate change mitigation strategies. Colored in green are strategies for governments and institutions. Colored in red are strategies for individuals.
 
-Since I am a chemist by trade, and am doing research at the interfce of materials chemistry and analytical chemsitry, I will address what it would mean for chemists to align their work with a paridigm that mitigates our carbon footprint. This topic will further be discussed in the next section of the website, but I will give a brief 
+Since I am a chemist by trade, and am doing research at the interfce of materials chemistry and analytical chemsitry, I will address what it would mean for chemists to align their work with a paridigm that mitigates our carbon footprint. This topic will further be discussed in the next section of the website.
 
 
