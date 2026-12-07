@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 <p align="center">
-<img src="/images/header.ng"width="680">
+<img src="/images/header.png"width="680">
 </p>
 
 ## Purpose of this Project
