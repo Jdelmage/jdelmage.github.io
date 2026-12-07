@@ -30,9 +30,14 @@ is causing irreversible changes to the planet. Amongst these changes are hotter 
 
 In the 2018 IPCC special report, they thoroughly disseminate the reality of what 1.5 degrees of warming and beyond would mean for the earth and humans. This is beyond the scope of this project, but the key point to take away is that remianing below the 1.5 degrees mark will require efforts from all sectors, requiring all hands on deck. However, recently, in 2026, it was announced that current research suggests the planet will overshoot the 1.5 degrees celcius goal set out in the Paris Agreement in 2015.[13] Despite this, governments, climate related institutions, and individuals should still take all effort to mitigate the impacts of climate change.
 
-Quoting directly from the IPCC, "_Climate change mitigation refers to actions or activities that limit emissions of greenhouse gases (GHGs) from entering the atmosphere and/or reduce their levels in the atmosphere_."
+Quoting directly from the IPCC, "_Climate change mitigation refers to actions or activities that limit emissions of greenhouse gases (GHGs) from entering the atmosphere and/or reduce their levels in the atmosphere_.".[14] On the largest scale, these actions are driven by the decisions of governments and the policies they put in place. This could include things like changes to how a country produces energy, taxes on burning fossil fuels, or legislation mandating that buildings are built with energy efficiency in mind. On a smaller scale, mitigation efforts can also be driven by individuals and the decisions they take, such as choosing to use public transit or a bike, being mindful of heating your home efficiently, or the dietary decisions we make, amonst others. In academic research labs, and in my case chemistry labs, we can also make decisions that work to mitigate our carbon footprint and impact on climate change. 
 
+<p align="center">
+  <img src="/images/mitigation_strategies.png" />
+</p>
 
-An important part of this is addressing academic research and the carbon footprint that our work can carry. Since I am a chemist by trade, and am doing research at the interfce of materials chemistry and analytical chemsitry, I will address what it would mean for chemists to align their work with a paridigm that mitigates our carbon footprint. 
+**Figure 4.** Examples of climate change mitigation strategies. Colored in green are strategies for governments and institutions. Colored in red are strategies for individuals.
+
+Since I am a chemist by trade, and am doing research at the interfce of materials chemistry and analytical chemsitry, I will address what it would mean for chemists to align their work with a paridigm that mitigates our carbon footprint. This topic will further be discussed in the next section of the website, but I will give a brief 
 
 
