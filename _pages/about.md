@@ -16,7 +16,7 @@ redirect_from:
 I am Jesse Delmage, a first year PhD student at the University of Victoria. I am also a student in the 2026 cohort of the Coastal Climate Solutions Leaders program, an NSERC CREATE program. This is my final project for our course, and I hope it can inform you about chemistry the role it plays in producing greenhouse gas emissions and driving climate change. 
 
 
-<img src="/images/Jesse.png" width="340">
+<img src="/images/jesse_d.jpg" width="340">
 
 
 ## Purpose of this Project
