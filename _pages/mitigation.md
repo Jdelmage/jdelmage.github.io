@@ -8,7 +8,6 @@ author_profile: true
 <p align="center">
   
 **A Story of Green Chemistry**
-
 </p>
 
 Some would argue that the first time that the environmental impacts of chemistry first took the main stage was the period following the publication of Rachel Carson's "_Silent Spring_". This book, which was centered on the usage of dichlorodiphenyltrichloroethane (DDT) in North America and the apocalyptic fallout on the environment.[18] This book was largely responsible for the passing of the National Environmental Responsibility Act, whose goal was to recognize that it is important to ensure scientists maintain conditions whereby man and the environment can healthily co-exist. However, it wasn't until three decades later, in 1997, that the green chemistry institute, and the first PhD program specializing in green chemistry, were founded. In the thirty years since, green chemistry has continued to grow and green chemists have begun to connect the dots between climate change and the chemical industry. 
