@@ -40,14 +40,23 @@ Shifting to a focus on the carbon footprint of academic chemistry labs, the larg
 
 <p align="center">
   <img src="/images/purchases_emissions.png" />
-  
-  **Figure 2.** Graphs showing the emissions arrising from purchases made within three chemistry research labs, and the breakdown of those purchases. (Left) breakdown of total purchases. (Right) Breakdown of consumables. Figure Credit: Estevez-Torres, A., Gauffre, F., Gouget, G., Grazon, C., & Loubet, P. (2024). Carbon footprint and mitigation strategies of three chemistry laboratories. Green Chemistry, 26(5), 2613–2622. https://doi.org/10.1039/d3gc03668e  
+
+  **Figure 3.** Graphs showing the emissions arrising from purchases made within three chemistry research labs, and the breakdown of those purchases. (Left) breakdown of total purchases. (Right) Breakdown of consumables. Figure Credit: Estevez-Torres, A., Gauffre, F., Gouget, G., Grazon, C., & Loubet, P. (2024). Carbon footprint and mitigation strategies of three chemistry laboratories. Green Chemistry, 26(5), 2613–2622. https://doi.org/10.1039/d3gc03668e  
 </p>
 
+To address the emissions from purchases, this paper identifies several mitigation strategies. The top two in effectiveness are increasing the lifetime of equiptment, and reducing the purchasing of equipment by pooling resources together. They also suggest recycling acetone, a commonly used solvent, and extending the lifetime of IT equipment, although these strategies are less effective. They estimated that implementing all of these strategies could decrease the emissions of a research laboratory by up to 12%.
 
-
+Another study, published in 2022 by the Irish Marine Institute, looked at using recyclable materials as a mitigation strategy for lessening their carbon footprint. The study focussed on routine analytical chemistry work that was monitoring biotoxins in shellfish that were destined for the market. They found that by switiching single use plastics to glass or paperboard alternatives and recycling polystyrene allowed them to reduce their single use plastic use by 69%.[22] They don't provide numbers, but by reducing their demand for single use plastics, they are indirectly reducing the emboddied emissions of the work they perform.  
 
 **Energy Demand of Chemistry Labs**
 
-In chemistry labs, we rely on several technologies that often have large demands in terms of energy requirements. Examples of this include instruments, used for analysis, fume hoods which are used to keep us safe, and hot plates that are used to add heat to chemical reactions. 
+Interestingly, following purchases, the next largest emitter in a chemistry lab was found to be heating. The study suggested that across the labs, 1-2 teqCO2 were produced per person by heating. This is a more difficult sector of emissions to address, as lab spaces often require maintaining specific temperatures for the operation of equipment, and also need to be warm enough for students to work comfortably. However, the study suggests that energy consumptions can be decreased by up to 40% by designing buildings to be energy efficient. Another aspect of the lab that can be targeted is the proper usage of fumehoods, including lowering sashs to appropriate levels when not in use. Improper usage of fume hoods can cause heat to be sucked out of the lab. Figure 4. shows an example of the proper usage of a fume hood to avoid drawing unnecessary energy. This same mitigation strategy was identified in another paper mentioned in the above section, whereby the Irish Marine Institute cut their energy consumption by 30% by implementing proper fumehood procedures.[22]
+
+<p align="center">
+  <img src="/images/fume_hood_use.png" />
+
+  **Figure 4.**  An example of the proper procedure for when a fumehood isn't in use. Closing the sash to the proper height stops the fumehood ventillation from drawing excess heat out of the lab space.
+</p>
+
+The study on the french labs addresses another mitigation strategy that could be implemented on an institutional level to address energy usage. They suggest that universities should explore fitting the roofs of buildings with solar planels, which could directly feed greener energy into the laboratories.[8] However, this strategy would obviously require that the universities pay the upfront cost of installing the solar panels. Further, in a region like Victoria, BC, this strategy won't be effective in the winter due to the constant cloud coverage. 
 
