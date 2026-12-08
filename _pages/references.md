@@ -59,6 +59,7 @@ Press, Cambridge, UK and New York, NY, USA. doi: 10.1017/9781009157926.002.
 
 [22]Kilcoyne, J., Bogan, Y., Duffy, C., & Hollowell, T. (2022). Reducing environmental impacts of marine biotoxin monitoring: A laboratory report. PLOS Sustainability and Transformation, 1(3), e0000001. https://doi.org/10.1371/journal.pstr.0000001
 
+[23]Smith, H. A., Cabling, L. P. B., Leonard, N. A., Dubrawski, K. L., & Buckley, H. L. (2024). Green Alginate Extraction from Macrocystis pyrifera for Bioplastic Applications: Physicochemical, Environmental Impact, and Chemical Hazard Analyses. ACS Sustainable Resource Management, 1(5), 958–969. https://doi.org/10.1021/acssusresmgt.4c00019
 
 
 
