@@ -46,5 +46,18 @@ Ball milling chemistry, often reffered to as mechanochemistry, relies on mechani
 
 **Figure 3.** Ball mill vessel and ball bearings respronsible for creating the mechanical energy that causes the chemicals to react. Credit: German Federal Institute for Materials Research and Testing (BAM)
 
+**Desinging Greener Materials**
+
+Haley Smith, a PhD candiate in the Buckley group did all of her research looking at greener methods of extracting alginate from kelp. Serving as a natural polymer, alginate will be an important material in the push to replace traditional plastics, with a market that is projected to grow to over a billion dollars by 2028.[23] Shown in Figure 4. is an alginate sample prepared by Haley. Therefore, in preparation for the expansion of the market, Haley aimed to develop more sustainable methods for making the material. She focussed on optimizing several variables, one of which is the kgCO2-eq of different methods. 
+
+<p align="center">
+<img src="/images/alginate.png" width="320" height="240" controls>
+</p>
+
+**Figure 4.** A sample of alginate (green) after a successful extraction. Credit: Haley Smith[23]
+
+In one of her early projects, Haley explored three different approaches to extracting alginate, and compared the costs of each, along with the quality of the derived polymer. All three approaches were compared to explore the CO2 equivalents produced, and determine the environmental impact of the different approaches. This allowed for one of the metrics of a successful material to be sustainability and climate impact. 
+
+In a more recent work, Haley was able to use a statistical method to optimize her chosen extraction method and further optimize the method to produce less emissions, while maintaining material quality. By focussing on several variables, including: temperature, extraction time, and sodium alginate concentration, the statistical method was able to produce optimized reaction conditions[24]. Under the optimized conditions, Haley decreased the energy consumption of her method by 67%, while also decreasing the global warming potential by 17%. This work serves as another highlight for the way that green chemistry can serve as a vessel for mitigating the climate impact of chemistry.
 
 
