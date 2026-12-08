@@ -16,6 +16,7 @@ chemical practices. Made up of twelve core principles, shown in Figure 1., green
 to understand the mitigation potential of chemistry. For example, principle 6, design for energy efficiency, lowers the energy imputs into a chemical reaction, limiting the carbon footprint. Another example is principle 2, atom economy, which aims to minimize the inputs used in a chemical reaction. As we have established, consumables have one of the largest carbon footprints in chemistry, so limiting them inherently limits the climate impact of a given body of work. To take these ideas a step further, I will analyze the mitigation potential of green chemistry through the lens of Kirsten Aasen, a PhD candidate in the Buckley group. 
 
 <p align="center">
+  
   <img src="/images/chemacs.jpg" />
   
   **Figure 1.** The 12 principles of green chemistry[4].
