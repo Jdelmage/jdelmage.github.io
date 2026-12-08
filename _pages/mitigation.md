@@ -8,6 +8,7 @@ author_profile: true
 <p align="center">
   
 **A Story of Green Chemistry**
+
 </p>
 
 Some would argue that the first time that the environmental impacts of chemistry first took the main stage was the period following the publication of Rachel Carson's "_Silent Spring_". This book, which was centered on the usage of dichlorodiphenyltrichloroethane (DDT) in North America and the apocalyptic fallout on the environment.[18] This book was largely responsible for the passing of the National Environmental Responsibility Act, whose goal was to recognize that it is important to ensure scientists maintain conditions whereby man and the environment can healthily co-exist. However, it wasn't until three decades later, in 1997, that the green chemistry institute, and the first PhD program specializing in green chemistry, were founded. In the thirty years since, green chemistry has continued to grow and green chemists have begun to connect the dots between climate change and the chemical industry. 
@@ -28,6 +29,7 @@ One might notice that none of the twelve principles of green chemistry inherentl
 <p align="center">
   
 **Ball Milling for Solventless Chemistry**
+
 </p>
 
 Kirsten Aasen, a PhD candidate in the Buckley group, has been exploring the usage on mechanochemistry in the synthesis of covalent organic frameworks (COFs). COFs are an emerging material in chemistry with applications in fields ranging from gas storage, to water filtration, and even drug release.[15] However, traditionally they are costly to synthesize, requiring the use of lots of solvents - often highly toxic solvetns - and high reaction temperatures. These conditions lead to a chemical reaction with a high embodied carbon and energy cost, and don't align well with sustainable chemistry. To address this shortcomings of COFs, Kirsten has explored mechanochemical synthesis of COFs, requiring very little solvent and no heating.[16]
