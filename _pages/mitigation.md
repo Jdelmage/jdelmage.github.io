@@ -20,16 +20,15 @@ to understand the mitigation potential of chemistry. For example, principle 6, d
   
   <img src="/images/chemacs.jpg" />
   
-  **Figure 1.** The 12 principles of green chemistry[4].
 </p>
 
-One might notice that none of the twelve principles of green chemistry inherently include climate change, at least not on the surface. However, if one takes the time to consider them further, they will realize that climate change is addressed inderectly by at least half of the principles, as described in Figure 2. Still, some chemists argue that the inclusion of climate change, through calculations of greenhouse gasses and analyses of the carbon footprint of a given chemistry, should be directly included in these principles.[2] Semantics aside, this section will dive further into the work done in the Buckley group at UVic, and discuss the ways in which it can be tied back to climate change mitigation.  
+  **Figure 1.** The 12 principles of green chemistry[4].
 
-<p align="center">
+One might notice that none of the twelve principles of green chemistry inherently include climate change, at least not on the surface. However, if one takes the time to consider them further, they will realize that climate change is addressed inderectly by at least half of the principles, as described in Figure 2. Still, some chemists argue that the inclusion of climate change, through calculations of greenhouse gasses and analyses of the carbon footprint of a given chemistry, should be directly included in these principles.[2] Semantics aside, this section will dive further into the work done in the Buckley group at UVic, and discuss the ways in which it can be tied back to climate change mitigation.  
   
 **Ball Milling for Solventless Chemistry**
 
-</p>
+
 
 Kirsten Aasen, a PhD candidate in the Buckley group, has been exploring the usage on mechanochemistry in the synthesis of covalent organic frameworks (COFs). COFs are an emerging material in chemistry with applications in fields ranging from gas storage, to water filtration, and even drug release.[15] However, traditionally they are costly to synthesize, requiring the use of lots of solvents - often highly toxic solvetns - and high reaction temperatures. These conditions lead to a chemical reaction with a high embodied carbon and energy cost, and don't align well with sustainable chemistry. To address this shortcomings of COFs, Kirsten has explored mechanochemical synthesis of COFs, requiring very little solvent and no heating.[16]
 <p align="center">
