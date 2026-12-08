@@ -55,6 +55,10 @@ Press, Cambridge, UK and New York, NY, USA. doi: 10.1017/9781009157926.002.
 
 [20]Massoumi Nejad, B., Enferadi, S., & Andrew, R. (2025). A comprehensive analysis of process-related CO2 emissions from Iran’s cement industry. Cleaner Environmental Systems, 16, 100251. https://doi.org/10.1016/j.cesys.2024.100251
 
+[21]Zheng, Q., Mao, H., Liang, C., Dou, X., McElhany, S., Carlos, C., Zhu, X., Wang, J., Li, Y., Chi, X., Parkinson, D., Maboudian, R., Ercius, P., Jackson, R. B., Cui, Y., & Monteiro, P. J. M. (2026). Sustainable cement production via a liquid-phase pathway. Nature, 660(8143), 92–98. https://doi.org/10.1038/s41586-026-11313-w
+
+
+
 
 
 
