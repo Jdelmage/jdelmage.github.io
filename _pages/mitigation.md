@@ -28,6 +28,7 @@ to understand the mitigation potential of chemistry. For example, principle 6, d
 One might notice that none of the twelve principles of green chemistry inherently include climate change, at least not on the surface. However, if one takes the time to consider them further, they will realize that climate change is addressed inderectly by at least half of the principles, as described in Figure 2. Still, some chemists argue that the inclusion of climate change, through calculations of greenhouse gasses and analyses of the carbon footprint of a given chemistry, should be directly included in these principles.[2] Semantics aside, this section will dive further into the work done in the Buckley group at UVic, and discuss the ways in which it can be tied back to climate change mitigation.  
 
 <p align="center">
+  
 **Ball Milling for Solventless Chemistry**
 </p>
 
