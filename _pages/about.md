@@ -47,3 +47,7 @@ I am Jesse Delmage, a first year PhD student at the University of Victoria. I am
 - Look at how mechanochemistry aims to mitigate the environmental impact of chemistry.
 - How can greener material design mitigate climate impacts?
 - We will view this phenomena through the lens of two Buckley group PhD students, Kirsten Aasen and Haley Smith.
+
+<p align="center">
+<img src="/images/lil_pic.jpg" width="340">
+</p>
