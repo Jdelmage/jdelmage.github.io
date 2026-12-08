@@ -57,6 +57,8 @@ Press, Cambridge, UK and New York, NY, USA. doi: 10.1017/9781009157926.002.
 
 [21]Zheng, Q., Mao, H., Liang, C., Dou, X., McElhany, S., Carlos, C., Zhu, X., Wang, J., Li, Y., Chi, X., Parkinson, D., Maboudian, R., Ercius, P., Jackson, R. B., Cui, Y., & Monteiro, P. J. M. (2026). Sustainable cement production via a liquid-phase pathway. Nature, 660(8143), 92–98. https://doi.org/10.1038/s41586-026-11313-w
 
+[22]Kilcoyne, J., Bogan, Y., Duffy, C., & Hollowell, T. (2022). Reducing environmental impacts of marine biotoxin monitoring: A laboratory report. PLOS Sustainability and Transformation, 1(3), e0000001. https://doi.org/10.1371/journal.pstr.0000001
+
 
 
 
