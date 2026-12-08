@@ -36,7 +36,15 @@ Another chemical that humans can never sate their hunger for is cement. During t
 
 **Production of Consumables**
 
-If one is concerned solely with the carbon footprint coming out of research labs, such as the work I will do as a PhD student, one of the largest slices of the carbon footprint pie is the production of consumables. Consumables 
+Shifting to a focus on the carbon footprint of academic chemistry labs, the largest emitting sector is typically goods that are purchased. Amongst purchases, consumables often take the largest cut of the greenhouse gas emissions; although sometimes it is outranked by lab equipment, depending on the type of chemitry a lab does.[8] One study, performed in 2024 by the lab of Philipe Loubet in Bordeaux, France, estimated the emissions of three seperate chemistry labs. What they found is that across all of the labs, purchases drove emissions, followed by heating of lab spaces. Shown in Figure 3. is the breakdown of the different emissions arising from the purchases sector. On the right of Figure 3. we can see that when consumables is further broken down, the emissions are dominated by chemicals, lab supplies, and solvents. 
+
+<p align="center">
+  <img src="/images/purchases_emissions.png" />
+  
+  **Figure 2.** Graphs showing the emissions arrising from purchases made within three chemistry research labs, and the breakdown of those purchases. (Left) breakdown of total purchases. (Right) Breakdown of consumables. Figure Credit: Estevez-Torres, A., Gauffre, F., Gouget, G., Grazon, C., & Loubet, P. (2024). Carbon footprint and mitigation strategies of three chemistry laboratories. Green Chemistry, 26(5), 2613–2622. https://doi.org/10.1039/d3gc03668e  
+</p>
+
+
 
 
 **Energy Demand of Chemistry Labs**
