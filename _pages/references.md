@@ -51,6 +51,8 @@ Press, Cambridge, UK and New York, NY, USA. doi: 10.1017/9781009157926.002.
 
 [18]Carson, R. (1962). Silent spring. Houghton Mifflin
 
+[19]Pagani, G., Hajimolana, Y., & Acar, C. (2024). Green hydrogen for ammonia production – A case for the Netherlands. International Journal of Hydrogen Energy, 52, 418–432. https://doi.org/10.1016/j.ijhydene.2023.06.309
+
 
 
 <!-- {% include base_path %} -->
