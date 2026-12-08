@@ -53,6 +53,9 @@ Press, Cambridge, UK and New York, NY, USA. doi: 10.1017/9781009157926.002.
 
 [19]Pagani, G., Hajimolana, Y., & Acar, C. (2024). Green hydrogen for ammonia production – A case for the Netherlands. International Journal of Hydrogen Energy, 52, 418–432. https://doi.org/10.1016/j.ijhydene.2023.06.309
 
+[20]Massoumi Nejad, B., Enferadi, S., & Andrew, R. (2025). A comprehensive analysis of process-related CO2 emissions from Iran’s cement industry. Cleaner Environmental Systems, 16, 100251. https://doi.org/10.1016/j.cesys.2024.100251
+
+
 
 
 <!-- {% include base_path %} -->
