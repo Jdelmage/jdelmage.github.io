@@ -61,6 +61,8 @@ Press, Cambridge, UK and New York, NY, USA. doi: 10.1017/9781009157926.002.
 
 [23]Smith, H. A., Cabling, L. P. B., Leonard, N. A., Dubrawski, K. L., & Buckley, H. L. (2024). Green Alginate Extraction from Macrocystis pyrifera for Bioplastic Applications: Physicochemical, Environmental Impact, and Chemical Hazard Analyses. ACS Sustainable Resource Management, 1(5), 958–969. https://doi.org/10.1021/acssusresmgt.4c00019
 
+[24]Greener citrate-assisted extraction of sodium alginate: Process optimization and the mechanical performance of alginate-based films. (2026). Green Chemistry, 28(6), 2846–2862. https://doi.org/10.1039/d5gc05514h
+
 
 
 
