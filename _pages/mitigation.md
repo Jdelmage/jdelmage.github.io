@@ -40,7 +40,7 @@ Kirsten Aasen, a PhD candidate in the Buckley group, has been exploring the usag
 Ball milling chemistry, often reffered to as mechanochemistry, relies on mechanical impact to cause a chemical reaction. The simplest version of this chemsitry is a mortar and pestle, whereby reagents are ground together manually by an operator. More commonly, researchers will use a machine similar to that shown in Figure 2, which uses electronic energy to shake the reagents rapidly inside the vessel. Also inside the vessel are several small balls, made of a material of choice, typically stainless stell, alumina, or zirconium, depending on the desired reaction conditions. An example of the ball mill vessel and the ball bearings can be seen in Figure 3. As previously mentioned, the main advantages of this is the tiny amounts of solvents required, adn the lack of heating required. Without solvent, or heating, the carbon footprint of the chemistry goes down considerably, making it more sustainable and climate friendly.[17]
 
 <p align="center">
-<img src="/images/ball_mill_bearing.gif" width="320" height="240" controls>
+<img src="/images/ball_mill_bearing.png" width="320" height="240" controls>
 </p>
 
 **Figure 3.** Ball mill vessel and ball bearings respronsible for creating the mechanical energy that causes the chemicals to react. Credit: German Federal Institute for Materials Research and Testing (BAM)
