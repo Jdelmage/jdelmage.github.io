@@ -45,4 +45,5 @@ I am Jesse Delmage, a first year PhD student at the University of Victoria. I am
 ## Emissions Mitigation Efforts in Chemistry - A Case Study
 - How can a green chemistry lens shift the chemistry-climate paradigm?
 - Look at how mechanochemistry aims to mitigate the environmental impact of chemistry.
-- We will view this phenomena through the lens of a Buckley group PhD student, Kirsten Aasen.
+- How can greener material design mitigate climate impacts?
+- We will view this phenomena through the lens of two Buckley group PhD students, Kirsten Aasen and Haley Smith.
