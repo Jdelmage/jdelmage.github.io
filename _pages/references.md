@@ -49,6 +49,7 @@ Press, Cambridge, UK and New York, NY, USA. doi: 10.1017/9781009157926.002.
 
 [17]Do, J.-L., & Friščić, T. (2017). Mechanochemistry: A Force of Synthesis. ACS Central Science, 3(1), 13–19. https://doi.org/10.1021/acscentsci.6b00277
 
+[18]Carson, R. (1962). Silent spring. Houghton Mifflin
 
 
 
